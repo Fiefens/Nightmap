@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Nightmap</RootNamespace>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.*" />
+    <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.*" />
+    <PackageReference Include="System.Net.Http.Json" Version="8.0.*" />
+    <PackageReference Include="GeoTimeZone" Version="5.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="cspice.dll" Condition="Exists('cspice.dll')" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="naif0012.tls" Condition="Exists('naif0012.tls')" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="de430.bsp" Condition="Exists('de430.bsp')" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="hyg.csv" Condition="Exists('hyg.csv')" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="ngc.csv" Condition="Exists('ngc.csv')" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="ConstellationLines.csv" Condition="Exists('ConstellationLines.csv')" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="LightPollutionGrid.bin" Condition="Exists('LightPollutionGrid.bin')" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="caldwell.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="cspice.a">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="cspice.so">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="messier.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

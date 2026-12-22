@@ -1,0 +1,110 @@
+Caldwell,NGC,Type,TypeFull,Magnitude,Size_arcmin,Distance_ly,RA_hms,Dec_dms,RA_deg,Dec_deg,Constellation,Season,CommonName
+C1,NGC 188,Oc,Open Cluster,8.1,14,4800,00 44.4,+85 20,11.1,85.33333,Cep,autumn,
+C2,NGC 40,Pl,Planetary Nebula,11.6,0.6,3500,00 13.0,+72 32,3.25,72.53333,Cep,autumn,Bow Tie Nebula
+C3,NGC 4236,Sb,Sb,9.7,21x7,7000000,12 16.7,+69 28,184.175,69.46667,Dra,spring,
+C4,NGC 7023,Bn,Bright Nebula,6.8,18x18,1400,21 01.8,+68 12,315.45,68.2,Cep,autumn,Iris Nebula
+C5,IC 342,Sp,Spiral Galaxy,9.2,18x17,13000000,03 46.8,+68 06,56.7,68.1,Cam,winter,
+C6,NGC 6543,Pl,Planetary Nebula,8.8,0.3/5.8,3000,17 58.6,+66 38,269.65,66.63333,Dra,summer,Cat's Eye Nebula
+C7,NGC 2403,Sp,Spiral Galaxy,8.9,18x10,14000000,07 36.9,+65 36,114.225,65.6,Cam,winter,
+C8,NGC 559,Oc,Open Cluster,9.5,4,3700,01 29.5,+63 18,22.375,63.3,Cas,autumn,
+C9,Sh2-155,Bn,Bright Nebula,7.7,50x10,2800,22 56.8,+62 37,344.2,62.61667,Cep,autumn,Cave Nebula
+C10,NGC 663,Oc,Open Cluster,7.1,16,7200,01 46.0,+61 15,26.5,61.25,Cas,autumn,
+C11,NGC 7635,Bn,Bright Nebula,7.0,15x8,7100,23 20.7,+61 12,350.175,61.2,Cas,autumn,Bubble Nebula
+C12,NGC 6946,Sp,Spiral Galaxy,9.7,11x9,18000000,20 34.8,+60 09,308.7,60.15,Cep,summer,
+C13,NGC 457,Oc,Open Cluster,6.4,13,,01 19.1,+58 20,19.775,58.33333,Cas,autumn,Owl / E.T. Cluster
+C14,NGC 869/884,Oc,Open Cluster,4.3,30&30,7300,02 20.0,+57 08,35.0,57.13333,Per,autumn,"Double Cluster, h & chi Persei"
+C15,NGC 6826,Pl,Planetary Nebula,9.8,0.5/2.3,2200,19 44.8,+50 31,296.2,50.51667,Cyg,summer,Blinking Planetary
+C16,NGC 7243,Oc,Open Cluster,6.4,21,2500,22 15.3,+49 53,333.825,49.88333,Lac,autumn,
+C17,NGC 147,El,Elliptical Galaxy,9.3,13x8,2300000,00 33.2,+48 30,8.3,48.5,Cas,autumn,
+C18,NGC 185,El,Elliptical Galaxy,9.2,12x9,2300000,00 39.0,+48 20,9.75,48.33333,Cas,autumn,
+C19,IC 5146,Bn,Bright Nebula,10.0,12x12,3300,21 53.5,+47 16,328.375,47.26667,Cyg,autumn,Cocoon Nebula
+C20,NGC 7000,Bn,Bright Nebula,6.0,120x100,1800,20 58.8,+44 20,314.7,44.33333,Cyg,summer,North America Nebula
+C21,NGC 4449,Ir,Irregular Galaxy,9.4,5x3,10000000,12 28.2,+44 06,187.05,44.1,CVn,spring,
+C22,NGC 7662,Pl,Planetary Nebula,9.2,0.3/2.2,3200,23 25.9,+42 33,351.475,42.55,And,autumn,Blue Snowball
+C23,NGC 891,Sb,Sb,9.9,14x2,31000000,02 22.6,+42 21,35.65,42.35,And,autumn,
+C24,NGC 1275,Sx,Seyfert Galaxy,11.6,2.6x1,230000000,03 19.8,+41 31,49.95,41.51667,Per,winter,Perseus A
+C25,NGC 2419,Gc,Globular Cluster,10.4,4.1,275000,07 38.1,+38 53,114.525,38.88333,Lyn,winter,
+C26,NGC 4244,Sp,Spiral Galaxy,10.6,16x2.5,10000000,12 17.5,+37 49,184.375,37.81667,CVn,spring,
+C27,NGC 6888,Bn,Bright Nebula,7.5,20x10,4700,20 12.0,+38 21,303.0,38.35,Cyg,summer,Crescent Nebula
+C28,NGC 752,Oc,Open Cluster,5.7,50,1200,01 57.8,+37 41,29.45,37.68333,And,autumn,
+C29,NGC 5005,Sb,Sb,9.8,5.4x2,69000000,13 10.9,+37 03,197.725,37.05,CVn,spring,
+C30,NGC 7331,Sb,Sb,9.5,11x4,47000000,22 37.1,+34 25,339.275,34.41667,Peg,autumn,
+C31,IC 405,Bn,Bright Nebula,6.0,30x19,1600,05 16.2,+34 16,79.05,34.26667,Aur,winter,Flaming Star Nebula
+C32,NGC 4631,Sp,Spiral Galaxy,9.3,15x3,22000000,12 42.1,+32 32,190.525,32.53333,CVn,spring,Whale Galaxy
+C33,NGC 6992/5,Sn,Supernova Remnant,,60x8,2500,20 56.4,+31 43,314.1,31.71667,Cyg,summer,East Veil Nebula
+C34,NGC 6960,Sn,Supernova Remnant,,70x6,2500,20 45.7,+30 43,311.425,30.71667,Cyg,summer,West Veil Nebula
+C35,NGC 4889,El,Elliptical Galaxy,11.4,3x2,300000000,13 00.1,+27 59,195.025,27.98333,Com,spring,
+C36,NGC 4559,Sp,Spiral Galaxy,9.8,10x4,32000000,12 36.0,+27 58,189.0,27.96667,Com,spring,
+C37,NGC 6885,Oc,Open Cluster,5.7,7,1950,20 12.0,+26 29,303.0,26.48333,Vul,summer,
+C38,NGC 4565,Sb,Sb,9.6,16x3,32000000,12 36.3,+25 59,189.075,25.98333,Com,spring,Needle Galaxy
+C39,NGC 2392,Pl,Planetary Nebula,9.9,0.2/0.7,4000,07 29.2,+20 55,112.3,20.91667,Gem,winter,Eskimo / Clown Nebula
+C40,NGC 3626,Sb,Sb,10.9,3x2,86000000,11 20.1,+18 21,170.025,18.35,Leo,spring,
+C41,Mel 25,Oc,Open Cluster,1.0,330,151,04 27.0,+16 00,66.75,16.0,Tau,winter,Hyades
+C42,NGC 7006,Gc,Globular Cluster,10.6,2.8,135000,21 01.5,+16 11,315.375,16.18333,Del,autumn,
+C43,NGC 7814,Sb,Sb,10.5,6x2,49000000,00 03.3,+16 09,0.825,16.15,Peg,autumn,
+C44,NGC 7479,Sb,Sb,11.0,4x3,106000000,23 04.9,+12 19,346.225,12.31667,Peg,autumn,
+C45,NGC 5248,Sp,Spiral Galaxy,10.2,6x4,74000000,13 37.5,+08 53,204.375,8.88333,Boo,spring,
+C46,NGC 2261,Bn,Bright Nebula,10.0,2x1,2500,06 39.2,+08 44,99.8,8.73333,Mon,winter,Hubble's Variable Nebula
+C47,NGC 6934,Gc,Globular Cluster,8.9,5.9,57000,20 34.2,+07 24,308.55,7.4,Del,summer,
+C48,NGC 2775,Sp,Spiral Galaxy,10.3,4.5x3,55000000,09 10.3,+07 02,137.575,7.03333,Cnc,spring,
+C49,NGC 2237-9,Bn,Bright Nebula,,80x60,4900,06 32.3,+05 03,98.075,5.05,Mon,winter,Rosette Nebula
+C50,NGC 2244,Oc,Open Cluster,4.8,24,4900,06 32.4,+04 52,98.1,4.86667,Mon,winter,
+C51,IC 1613,Ir,Irregular Galaxy,9.0,12x11,2300000,01 04.8,+02 07,16.2,2.11667,Cet,autumn,
+C52,NGC 4697,El,Elliptical Galaxy,9.3,6x3,76000000,12 48.6,-05 48,192.15,-5.8,Vir,spring,
+C53,NGC 3115,El,Elliptical Galaxy,9.1,8x3,22000000,10 05.2,-07 43,151.3,-7.71667,Sex,spring,Spindle Galaxy
+C54,NGC 2506,Oc,Open Cluster,7.6,7,10000,08 00.2,-10 47,120.05,-10.78333,Mon,winter,
+C55,NGC 7009,Pl,Planetary Nebula,8.3,2.5/1,1400,21 04.2,-11 22,316.05,-11.36667,Aqr,autumn,Saturn Nebula
+C56,NGC 246,Pl,Planetary Nebula,8.0,3.8,1600,00 47.0,-11 53,11.75,-11.88333,Cet,autumn,
+C57,NGC 6822,Ir,Irregular Galaxy,9.3,10x9,2300000,19 44.9,-14 48,296.225,-14.8,Sgr,summer,Barnard's Galaxy
+C58,NGC 2360,Oc,Open Cluster,7.2,13,3700,07 17.8,-15 37,109.45,-15.61667,CMa,winter,
+C59,NGC 3242,Pl,Planetary Nebula,8.6,0.3/21,1400,10 24.8,-18 38,156.2,-18.63333,Hya,spring,Ghost of Jupiter
+C60,NGC 4038,Sp,Spiral Galaxy,11.3,2.6x1.8,83000000,12 01.9,-18 52,180.475,-18.86667,Crv,spring,Antennae Galaxies
+C61,NGC 4039,Sp,Spiral Galaxy,13.0,3.2x2.2,83000000,12 01.9,-18 53,180.475,-18.88333,Crv,spring,Antennae Galaxies
+C62,NGC 247,Sp,Spiral Galaxy,8.9,20x7,6800000,00 47.1,-20 46,11.775,-20.76667,Cet,autumn,
+C63,NGC 7293,Pl,Planetary Nebula,6.5,13,522,22 29.6,-20 48,337.4,-20.8,Aqr,autumn,Helix Nebula
+C64,NGC 2362,Oc,Open Cluster,4.1,8,5100,07 18.8,-24 57,109.7,-24.95,CMa,winter,
+C65,NGC 253,Sp,Spiral Galaxy,7.1,25x7,9800000,00 47.6,-25 17,11.9,-25.28333,Scl,autumn,Sculptor Galaxy
+C66,NGC 5694,Gc,Globular Cluster,10.2,3.6,113000,14 39.6,-26 32,219.9,-26.53333,Hya,spring,
+C67,NGC 1097,Sb,Sb,9.2,9x6,47000000,02 46.3,-30 17,41.575,-30.28333,For,autumn,
+C68,NGC 6729,Bn,Bright Nebula,9.7,1.0,424,19 01.9,-36 57,285.475,-36.95,CrA,summer,
+C69,NGC 6302,Pl,Planetary Nebula,12.8,0.8,5200,17 13.7,-37 06,258.425,-37.1,Sco,summer,Bug Nebula
+C70,NGC 300,Sp,Spiral Galaxy,8.1,20x13,3900000,00 54.9,-37 41,13.725,-37.68333,Scl,autumn,
+C71,NGC 2477,Oc,Open Cluster,5.8,27,3700,07 52.3,-38 33,118.075,-38.55,Pup,winter,
+C72,NGC 55,Sb,Sb,8.2,32x6,4200000,00 14.9,-39 11,3.725,-39.18333,Scl,autumn,
+C73,NGC 1851,Gc,Globular Cluster,7.3,11,39400,05 14.1,-40 03,78.525,-40.05,Col,winter,
+C74,NGC 3132,Pl,Planetary Nebula,8.2,0.8,2000,10 07.7,-40 26,151.925,-40.43333,Vel,spring,Eight Burst Nebula
+C75,NGC 6124,Oc,Open Cluster,5.8,29,1500,16 25.6,-40 40,246.4,-40.66667,Sco,summer,
+C76,NGC 6231,Oc,Open Cluster,2.6,15,6000,16 54.0,-41 48,253.5,-41.8,Sco,summer,
+C77,NGC 5128,Px,Peculiar Galaxy,7.0,18x14,16000000,13 25.5,-43 01,201.375,-43.01667,Cen,spring,Centaurus A
+C78,NGC 6541,Gc,Globular Cluster,6.6,13,22300,18 08.0,-43 42,272.0,-43.7,CrA,summer,
+C79,NGC 3201,Gc,Globular Cluster,6.7,18,17000,10 17.6,-46 25,154.4,-46.41667,Vel,spring,
+C80,NGC 5139,Gc,Globular Cluster,3.6,36,17300,13 26.8,-47 29,201.7,-47.48333,Cen,spring,Omega Centauri
+C81,NGC 6352,Gc,Globular Cluster,8.1,7,18600,17 25.5,-48 25,261.375,-48.41667,Ara,summer,
+C82,NGC 6193,Oc,Open Cluster,5.2,15,4300,16 41.3,-48 46,250.325,-48.76667,Ara,summer,
+C83,NGC 4945,Sp,Spiral Galaxy,9.5,20x4,17000000,13 05.4,-49 28,196.35,-49.46667,Cen,spring,
+C84,NGC 5286,Gc,Globular Cluster,7.6,9,36000,13 46.4,-51 22,206.6,-51.36667,Cen,spring,
+C85,IC 2391,Oc,Open Cluster,2.5,50,500,08 40.2,-53 04,130.05,-53.06667,Vel,winter,Omicron Vel Cluster
+C86,NGC 6397,Gc,Globular Cluster,5.6,26,7500,17 40.7,-53 40,265.175,-53.66667,Ara,summer,
+C87,NGC 1261,Gc,Globular Cluster,8.4,7,55500,03 12.3,-55 13,48.075,-55.21667,Hor,winter,
+C88,NGC 5823,Oc,Open Cluster,7.9,10,3400,15 05.7,-55 36,226.425,-55.6,Cir,summer,
+C89,NGC 6087,Oc,Open Cluster,5.4,12,3300,16 18.9,-57 54,244.725,-57.9,Nor,summer,S Norma Cluster
+C90,NGC 2867,Pl,Planetary Nebula,9.7,0.2,5500,09 21.4,-58 19,140.35,-58.31667,Car,spring,
+C91,NGC 3532,Oc,Open Cluster,3.0,55,1600,11 06.4,-58 40,166.6,-58.66667,Car,spring,
+C92,NGC 3372,Bn,Bright Nebula,6.2,120x120,7500,10 43.8,-59 52,160.95,-59.86667,Car,spring,Eta Carinae Nebula
+C93,NGC 6752,Gc,Globular Cluster,5.4,20,13000,19 10.9,-59 59,287.725,-59.98333,Pav,summer,
+C94,NGC 4755,Oc,Open Cluster,4.2,10,4900,12 53.6,-60 20,193.4,-60.33333,Cru,spring,Jewel Box
+C95,NGC 6025,Oc,Open Cluster,5.1,12,2500,16 03.7,-60 30,240.925,-60.5,TrA,summer,
+C96,NGC 2516,Oc,Open Cluster,3.8,30,1300,07 58.3,-60 52,119.575,-60.86667,Car,winter,
+C97,NGC 3766,Oc,Open Cluster,5.3,12,5800,11 36.1,-61 37,174.025,-61.61667,Cen,spring,
+C98,NGC 4609,Oc,Open Cluster,6.9,5,4200,12 42.3,-62 58,190.575,-62.96667,Cru,spring,
+C99,-,Dn,Dark Nebula,,400x300,610,12 53.0,-63 00,193.25,-63.0,Cru,spring,Coalsack Nebula
+C100,IC 2944,Oc,Open Cluster,4.5,15,6000,11 36.6,-63 02,174.15,-63.03333,Cen,spring,Lambda Centauri Nebula
+C101,NGC 6744,Sb,Sb,9.0,16x10,34000000,19 09.8,-63 51,287.45,-63.85,Pav,summer,
+C102,IC 2602,Oc,Open Cluster,1.9,50,492,10 43.2,-64 24,160.8,-64.4,Car,spring,Theta Car Cluster
+C103,NGC 2070,Bn,Bright Nebula,1.0,40x25,170000,05 38.7,-69 06,84.675,-69.1,Dor,winter,Tarantula Nebula
+C104,NGC 362,Gc,Globular Cluster,6.6,13,27700,01 03.2,-70 51,15.8,-70.85,Tuc,autumn,
+C105,NGC 4833,Gc,Globular Cluster,7.3,14,19600,12 59.6,-70 53,194.9,-70.88333,Mus,spring,
+C106,NGC 104,Gc,Globular Cluster,4.0,31,14700,00 24.1,-72 05,6.025,-72.08333,Tuc,autumn,47 Tucanae
+C107,NGC 6101,Gc,Globular Cluster,9.3,11,49900,16 25.8,-72 12,246.45,-72.2,Aps,summer,
+C108,NGC 4372,Gc,Globular Cluster,7.8,19,18900,12 25.8,-72 40,186.45,-72.66667,Mus,spring,
+C109,NGC 3195,Pl,Planetary Nebula,11.6,40x35,5400,10 09.5,-80 52,152.375,-80.86667,Cha,spring,

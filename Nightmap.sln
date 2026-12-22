@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nightmap", "Nightmap\Nightmap.csproj", "{33FAD759-A603-47BD-B959-B20D70BDF919}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{33FAD759-A603-47BD-B959-B20D70BDF919}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33FAD759-A603-47BD-B959-B20D70BDF919}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33FAD759-A603-47BD-B959-B20D70BDF919}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33FAD759-A603-47BD-B959-B20D70BDF919}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BBBCD701-3326-4564-A8DA-10A71957CBF0}
+	EndGlobalSection
+EndGlobal
