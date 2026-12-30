@@ -20,6 +20,55 @@ namespace Nightmap
 
         //-4-
 
+        //both catalogs from the Combined sheet of NightmapCatalog.xlsx
+        public List<CatalogTarget> LoadWorkbook(string path)
+        {
+            var results = new List<CatalogTarget>();
+            if (!File.Exists(path)) return results;
+
+            foreach (var row in ExcelSheet.Read(path, "Combined", "CatalogID"))
+            {
+                string Text(string column) => row.TryGetValue(column, out string value) ? value : "";
+
+                string id = Text("CatalogID");
+                bool isMessier = id.StartsWith('M');
+                if (!isMessier && !id.StartsWith('C')) continue;
+
+                //M comments are whole sentences and C names come in lists, first bit is enough
+                string commonName = Text("CommonName").Split(isMessier ? '.' : ',')[0].Trim();
+                string ngcKey = Text("NGC_Key");
+                string type = Text("SourceType");
+
+                var target = new CatalogTarget
+                {
+                    CatalogId = id,
+                    Family = isMessier ? CatalogFamily.Messier : CatalogFamily.Caldwell,
+                    //IC numbers are a different list, so they don't count
+                    NgcId = ngcKey.StartsWith("NGC") && int.TryParse(ngcKey.Substring(3), out int ngc) ? ngc : null,
+                    Name = id,
+                    CommonName = commonName == "" ? null : commonName,
+                    RA = ParseDouble(Text("RA_deg")),
+                    Dec = ParseDouble(Text("Dec_deg")),
+                    Type = type,
+                    Magnitude = ParseDouble(Text("Mag")),
+                    SizeArcmin = ParseOptional(Text("Size_Major")),
+                    SizeMinorArcmin = ParseOptional(Text("Size_Minor")),
+                    SbAdjust = ParseDouble(Text("SB_Adjust")),
+                    Constellation = Text("Constellation") == "" ? null : Text("Constellation"),
+                    Kind = Enum.TryParse(Text("Kind"), true, out ObjectKind kind) ? kind : ClassifyType(type)
+                };
+
+                if (!target.SizeArcmin.HasValue) target.SizeArcmin = DefaultSizeArcmin(target.Kind);
+
+                Finish(target);
+                results.Add(target);
+            }
+
+            return results;
+        }
+
+        //the two csv loaders below are the old way in, only the web version still uses them
+
         public List<CatalogTarget> LoadMessier(string path)
         {
             var results = new List<CatalogTarget>();
