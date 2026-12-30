@@ -25,17 +25,14 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Update="caldwell.csv">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    <None Update="NightmapCatalog.xlsx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Update="cspice.a">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Update="cspice.so">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-    <None Update="messier.csv">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
   </ItemGroup>
 

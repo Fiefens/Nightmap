@@ -252,12 +252,12 @@ namespace Nightmap
         //cool stuff to look at + stars to hop from
         private void LoadCatalogs()
         {
-            var messier = _catalogLoader.LoadMessier(DataFile("messier.csv"));
-            var caldwell = _catalogLoader.LoadCaldwell(DataFile("caldwell.csv"));
-            State.CatalogTargets = messier.Concat(caldwell).ToList();
+            State.CatalogTargets = _catalogLoader.LoadWorkbook(DataFile("NightmapCatalog.xlsx"));
+            int messier = State.CatalogTargets.Count(t => t.Family == CatalogFamily.Messier);
+            int caldwell = State.CatalogTargets.Count - messier;
             State.AnchorStars = _catalogLoader.LoadAnchorStars(DataFile("hyg.csv"));
 
-            State.Log($"  Target catalog: {messier.Count} Messier + {caldwell.Count} Caldwell " +
+            State.Log($"  Target catalog: {messier} Messier + {caldwell} Caldwell " +
                       $"({State.CatalogTargets.Count} total)");
             State.Log($"  Anchor stars loaded: {State.AnchorStars.Count}");
         }
